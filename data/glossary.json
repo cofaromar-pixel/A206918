@@ -1,0 +1,152 @@
+[
+  {
+    "term": "Almacenamiento",
+    "definition": "Tenencia y custodia de productos dentro de un espacio físico definido.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Buenas Prácticas de Distribución (BPD)",
+    "definition": "Acciones tendientes a garantizar que la calidad de los medicamentos se mantiene en todas las etapas de la cadena de suministro.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Distribución",
+    "definition": "Cualquier actividad de tenencia, venta, abastecimiento y expedición de medicamentos, sea a título oneroso o gratuito, excluida la dispensa al público.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Dispensa / Dispensación",
+    "definition": "Provisión al público de especialidades medicinales, sea a título oneroso o gratuito.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Distribuidor de medicamentos",
+    "definition": "Empresa que se dedica al almacenamiento y distribución de medicamentos, conforme a las figuras previstas por la normativa sanitaria aplicable.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Empresa transportista",
+    "definition": "Empresa que realiza únicamente el transporte de los medicamentos.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Trasbordo / Cross docking",
+    "definition": "Acción de consolidar mercadería de diferentes orígenes para su posterior envío a destino final.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Depósito de trasbordo de medicamentos",
+    "definition": "Depósito para almacenamiento temporario de medicamentos en tránsito, a la espera del trasbordo hacia destinos finales.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Medicamento",
+    "definition": "Preparación o producto farmacéutico para prevención, diagnóstico y/o tratamiento, o para modificar sistemas fisiológicos en beneficio de la persona.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Medicamento falsificado",
+    "definition": "Producto deliberadamente elaborado y/o etiquetado de manera fraudulenta, con información incorrecta sobre identidad u origen; puede incluir ausencia, exceso o insuficiencia de principios activos, o empaque falsificado.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Cuarentena",
+    "definition": "Situación en que los productos son aislados a la espera de decisión respecto de su aprobación, rechazo o reprocesamiento.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Gestión de la calidad",
+    "definition": "Actividades coordinadas para dirigir y controlar una organización en lo relativo a la calidad.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Sistema de calidad",
+    "definition": "Suma de los aspectos de un sistema que aplica la política de calidad y garantiza el cumplimiento de objetivos.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Riesgo",
+    "definition": "Combinación de la probabilidad de que un daño suceda y la gravedad de dicho daño.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Gestión de riesgos para la calidad",
+    "definition": "Proceso sistemático para valoración, control, comunicación y revisión de riesgos para la calidad a lo largo del ciclo de vida del producto.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Análisis de riesgo",
+    "definition": "Proceso sistemático para evaluar riesgos asociados a peligros identificados; se basa en ciencia y experiencia y se sustenta por control, revisión y comunicación.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Persona responsable",
+    "definition": "Persona que participa en decisiones y/o aprobación de procesos, gestiones o transacciones comerciales por su función dentro de la organización.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Calibración",
+    "definition": "Operaciones que establecen la relación entre los valores indicados por un instrumento y los valores conocidos de un estándar de referencia, bajo condiciones específicas.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Calificación",
+    "definition": "Acción para evidenciar que áreas y/o equipos trabajan correctamente y conducen a los resultados esperados.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Validación",
+    "definition": "Demostración de que un procedimiento, proceso, actividad o sistema produce realmente los resultados esperados.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Retiro de mercado",
+    "definition": "Remoción definitiva de un producto presente en el mercado ante infracción normativa o sospecha; puede iniciarse por titular o Autoridad Sanitaria.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Área segregada",
+    "definition": "Área que provee separación completa de todos los aspectos de una operación, incluyendo movimiento de personal y equipamiento; incluye barreras físicas.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Estudio clínico",
+    "definition": "Conjunto de actividades para obtener conocimiento generalizable sobre salud humana; puede ser observacional o experimental; incluye farmacología clínica.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Establecimiento asistencial",
+    "definition": "Establecimiento público o privado dedicado al diagnóstico y/o tratamiento de pacientes (hospitales, sanatorios, clínicas, etc.).",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "Trazabilidad por unidad",
+    "definition": "Sistema de seguimiento y rastreo colocado en el empaque (unidad de venta) que permite reconstruir la cadena de distribución de cada unidad individualmente.",
+    "source": "ANMAT 2069/2018 Anexo — Definiciones"
+  },
+  {
+    "term": "CAPA",
+    "definition": "Acciones Correctivas y Preventivas: acciones para corregir una no conformidad y prevenir su recurrencia (término de gestión de calidad usado en el texto).",
+    "source": "Uso habitual en BPD/GxP"
+  },
+  {
+    "term": "POE",
+    "definition": "Procedimiento Operativo Estándar: documento que describe paso a paso cómo realizar una tarea de forma uniforme y consistente.",
+    "source": "Capítulo 3"
+  },
+  {
+    "term": "Mapa térmico / mapeo de temperatura",
+    "definition": "Estudio representativo para identificar fluctuaciones y puntos críticos de temperatura en un área o equipo, y ubicar registradores de forma adecuada.",
+    "source": "Capítulo 5"
+  },
+  {
+    "term": "FEFO",
+    "definition": "First Expired, First Out: criterio de despacho priorizando el lote con vencimiento más próximo.",
+    "source": "Buenas prácticas logísticas"
+  },
+  {
+    "term": "GLN / CUFE",
+    "definition": "Identificadores usados en trazabilidad para origen/destino en transacciones; cuando aplica el SNT deben consignarse en documentación.",
+    "source": "Capítulo 6 (SNT)"
+  }
+]
